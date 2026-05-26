@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="个人主页 — 开发者作品集">
+  <meta name="theme-color" content="#09090b">
+  <title>你的名字 · 个人主页</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%237c6cff'/><text x='16' y='22' text-anchor='middle' font-size='16' fill='white'>P</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/chat.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <div class="page-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+  </div>
+
+  <header class="header" id="top">
+    <div class="wrap header-row">
+      <a href="#top" class="logo">
+        <span class="logo-icon">P</span>
+        <span>Portfolio</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="主导航">
+        <a href="#about">关于</a>
+        <a href="#skills">技能</a>
+        <a href="#experience">经历</a>
+        <a href="#projects">项目</a>
+        <a href="#chat">AI 助手</a>
+        <a href="#contact">联系</a>
+      </nav>
+
+      <div class="header-tools">
+        <button type="button" class="icon-btn" id="theme-btn" aria-label="切换主题">
+          <svg class="ico-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="ico-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="菜单">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-layout">
+        <div class="hero-copy reveal">
+          <p class="badge">
+            <span class="dot"></span>
+            开放合作中
+          </p>
+          <h1>
+            你好，我是<br>
+            <span class="text-gradient">你的名字</span>
+          </h1>
+          <p class="lead">全栈开发者 · 专注简洁体验与可靠工程</p>
+          <p class="desc">
+            我构建高性能 Web 应用，从界面到 API 再到部署。
+            相信好的产品应当简单、美观、易于维护。
+          </p>
+          <div class="actions">
+            <a href="#chat" class="btn primary">体验 AI 助手</a>
+            <a href="#projects" class="btn secondary">查看项目</a>
+          </div>
+          <dl class="metrics">
+            <div><dt>经验</dt><dd>3+ 年</dd></div>
+            <div><dt>项目</dt><dd>20+</dd></div>
+            <div><dt>方向</dt><dd>全栈</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-panel reveal" data-delay="1">
+          <div class="profile-card">
+            <div class="avatar" aria-hidden="true">YN</div>
+            <p class="profile-role">Developer</p>
+          </div>
+          <pre class="terminal" aria-hidden="true"><code><span class="t-dim">$</span> whoami
+<span class="t-key">name</span>: <span class="t-val">"你的名字"</span>
+<span class="t-key">stack</span>: [<span class="t-val">"Web"</span>, <span class="t-val">"API"</span>]
+<span class="t-key">status</span>: <span class="t-ok">available</span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="block">
+      <div class="wrap">
+        <header class="block-head reveal">
+          <span class="label">01 / 关于</span>
+          <h2>关于我</h2>
+        </header>
+        <div class="split">
+          <div class="prose reveal">
+            <p>我是一名充满好奇心的开发者，关注<strong>用户体验</strong>与<strong>代码质量</strong>。日常工作涵盖前端、后端与 DevOps，也乐于参与产品讨论。</p>
+            <p>业余时间喜欢开源、阅读与设计。如果你有有趣的想法，欢迎随时联系。</p>
+          </div>
+          <aside class="card reveal" data-delay="1">
+            <h3>基本信息</h3>
+            <ul class="info">
+              <li><span>所在地</span><span>中国</span></li>
+              <li><span>语言</span><span>中文 / English</span></li>
+              <li><span>兴趣</span><span>开源 · 设计</span></li>
+              <li><span>邮箱</span><a href="mailto:you@example.com">you@example.com</a></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="block block-alt">
+      <div class="wrap">
+        <header class="block-head reveal">
+          <span class="label">02 / 技能</span>
+          <h2>技术栈</h2>
+        </header>
+        <div class="grid-3">
+          <article class="card skill reveal">
+            <h3>前端</h3>
+            <p>HTML, CSS, JavaScript, TypeScript, React, Vue</p>
+            <ul class="chips"><li>响应式</li><li>性能</li><li>a11y</li></ul>
+          </article>
+          <article class="card skill reveal" data-delay="1">
+            <h3>后端</h3>
+            <p>Node.js, Python, REST, GraphQL, 数据库设计</p>
+            <ul class="chips"><li>PostgreSQL</li><li>Redis</li><li>Docker</li></ul>
+          </article>
+          <article class="card skill reveal" data-delay="2">
+            <h3>工具</h3>
+            <p>Git, CI/CD, Linux, Figma, 敏捷协作</p>
+            <ul class="chips"><li>GitHub Actions</li><li>Vercel</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="block">
+      <div class="wrap">
+        <header class="block-head reveal">
+          <span class="label">03 / 经历</span>
+          <h2>工作与教育</h2>
+        </header>
+        <ol class="timeline">
+          <li class="reveal">
+            <time datetime="2024">2024 — 至今</time>
+            <h3>高级前端工程师</h3>
+            <p class="org">某科技公司</p>
+            <p>负责核心产品前端架构、组件库与性能优化。</p>
+          </li>
+          <li class="reveal" data-delay="1">
+            <time datetime="2022">2022 — 2024</time>
+            <h3>全栈开发工程师</h3>
+            <p class="org">某创业公司</p>
+            <p>从 0 到 1 参与 SaaS 产品开发与上线运维。</p>
+          </li>
+          <li class="reveal" data-delay="2">
+            <time datetime="2018">2018 — 2022</time>
+            <h3>计算机科学 · 学士</h3>
+            <p class="org">某大学</p>
+            <p>主修软件工程，参与课程项目与编程竞赛。</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="block block-alt">
+      <div class="wrap">
+        <header class="block-head reveal">
+          <span class="label">04 / 项目</span>
+          <h2>精选作品</h2>
+          <p class="sub">近期完成或参与的代表性项目</p>
+        </header>
+        <div class="grid-2">
+          <article class="project reveal">
+            <div class="project-cover" style="--h: 250">01</div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="year">2025</span>
+                <ul class="chips"><li>OpenAI</li><li>Demo</li></ul>
+              </div>
+              <h3>AI 智能助手</h3>
+              <p>ChatGPT 风格对话界面，流式回复与多会话管理（见下方演示）。</p>
+              <div class="links"><a href="#chat">体验</a></div>
+            </div>
+          </article>
+          <article class="project reveal" data-delay="1">
+            <div class="project-cover" style="--h: 160">02</div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="year">2024</span>
+                <ul class="chips"><li>Vue</li><li>Python</li></ul>
+              </div>
+              <h3>数据仪表盘</h3>
+              <p>多数据源接入、自定义图表与告警的可视化系统。</p>
+              <div class="links"><a href="#">预览</a><a href="#">源码</a></div>
+            </div>
+          </article>
+          <article class="project reveal" data-delay="2">
+            <div class="project-cover" style="--h: 35">03</div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="year">2024</span>
+                <ul class="chips"><li>CSS</li><li>静态站点</li></ul>
+              </div>
+              <h3>博客主题</h3>
+              <p>极简博客模板，支持暗色模式与 SEO 友好结构。</p>
+              <div class="links"><a href="#">预览</a><a href="#">源码</a></div>
+            </div>
+          </article>
+          <article class="project reveal" data-delay="3">
+            <div class="project-cover" style="--h: 290">04</div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="year">2023</span>
+                <ul class="chips"><li>CLI</li><li>Rust</li></ul>
+              </div>
+              <h3>开发工具集</h3>
+              <p>跨平台命令行工具，提升本地开发工作流效率。</p>
+              <div class="links"><a href="#">预览</a><a href="#">源码</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI Chat -->
+    <section id="chat" class="block chat-section">
+      <div class="wrap">
+        <header class="block-head reveal">
+          <span class="label">05 / AI 助手</span>
+          <h2>智能对话</h2>
+          <p class="sub">基于 OpenAI 的聊天体验（当前为前端 Demo，回复为模拟演示）</p>
+        </header>
+
+        <div class="chat-app reveal" data-delay="1" role="application" aria-label="AI 聊天助手">
+          <aside class="chat-sidebar" id="chat-sidebar" aria-label="聊天记录">
+            <div class="chat-sidebar-head">
+              <button type="button" class="chat-new-btn" id="chat-new-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                新对话
+              </button>
+            </div>
+            <ul class="chat-history" id="chat-history" role="list"></ul>
+            <p class="chat-sidebar-foot">
+              <span class="chat-demo-pill">Demo</span>
+              OpenAI · 本地演示
+            </p>
+          </aside>
+
+          <div class="chat-main">
+            <header class="chat-toolbar">
+              <button type="button" class="chat-menu-btn" id="chat-menu-btn" aria-label="打开聊天记录" aria-expanded="false" aria-controls="chat-sidebar">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+              </button>
+              <div class="chat-toolbar-title">
+                <span class="chat-model-dot" aria-hidden="true"></span>
+                <span id="chat-title">新对话</span>
+              </div>
+              <span class="chat-model-badge">gpt-4o-mini</span>
+            </header>
+
+            <div class="chat-messages-wrap" id="chat-messages-wrap">
+              <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-relevant="additions">
+                <div class="chat-welcome" id="chat-welcome">
+                  <div class="chat-welcome-icon" aria-hidden="true">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                  </div>
+                  <h3>有什么可以帮你的？</h3>
+                  <p>我是你的 AI 助手演示。可以问我技术问题、写作建议或头脑风暴。</p>
+                  <div class="chat-suggestions" id="chat-suggestions">
+                    <button type="button" class="chat-suggestion" data-prompt="介绍一下全栈开发的学习路径">全栈学习路径</button>
+                    <button type="button" class="chat-suggestion" data-prompt="帮我写一段简洁的个人介绍">写个人介绍</button>
+                    <button type="button" class="chat-suggestion" data-prompt="解释什么是 REST API">什么是 REST API</button>
+                    <button type="button" class="chat-suggestion" data-prompt="给我三个提升代码质量的建议">代码质量建议</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <footer class="chat-composer">
+              <form class="chat-form" id="chat-form">
+                <div class="chat-input-wrap">
+                  <textarea
+                    id="chat-input"
+                    rows="1"
+                    placeholder="输入消息…"
+                    aria-label="聊天输入"
+                    autocomplete="off"
+                  ></textarea>
+                  <button type="submit" class="chat-send-btn" id="chat-send-btn" aria-label="发送消息" disabled>
+                    <svg class="ico-send" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+                    <svg class="ico-stop" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>
+                  </button>
+                </div>
+                <p class="chat-hint">Demo 模式：回复为本地模拟。接入真实 OpenAI 需后端 API 代理。</p>
+              </form>
+            </footer>
+          </div>
+
+          <div class="chat-sidebar-backdrop" id="chat-sidebar-backdrop" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="block block-alt">
+      <div class="wrap">
+        <header class="block-head reveal">
+          <span class="label">06 / 联系</span>
+          <h2>保持联系</h2>
+          <p class="sub">有合作、职位或交流想法，欢迎来信。</p>
+        </header>
+        <div class="split">
+          <form class="card form reveal" id="form" novalidate>
+            <div class="field">
+              <label for="name">姓名</label>
+              <input type="text" id="name" name="name" required placeholder="你的名字" autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="email">邮箱</label>
+              <input type="email" id="email" name="email" required placeholder="you@example.com" autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="msg">消息</label>
+              <textarea id="msg" name="message" rows="5" required placeholder="想说点什么…"></textarea>
+            </div>
+            <button type="submit" class="btn primary full">发送消息</button>
+            <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+          </form>
+          <aside class="contact-side reveal" data-delay="1">
+            <a href="mailto:you@example.com" class="email-big">you@example.com</a>
+            <p>通常 1–2 个工作日内回复。</p>
+            <nav class="social" aria-label="社交媒体">
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </nav>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-row">
+      <p>© <span id="year"></span> 你的名字</p>
+      <a href="#top">返回顶部 ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/chat.js"></script>
+</body>
+</html>
